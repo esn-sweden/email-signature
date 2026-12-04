@@ -51,7 +51,7 @@ function renderSignature() {
     copyBtn.disabled = false;
   } catch (error: unknown) {
     if (error instanceof Error) {
-      preview.innerHTML = error.message;
+      preview.textContent = error.message;
       copyBtn.disabled = true;
     } else {
       console.error("An unexpected error occurred:", error);
